@@ -37,4 +37,8 @@ test-results/
 .idea/
 .vscode/
 .DS_Store
-Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
